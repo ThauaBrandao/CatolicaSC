@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\thaua.silva\\Desktop\\2B_POO_SOLUCOES\\SistemaBiblioteca\\Biblioteca.Console\\Biblioteca.Console.csproj": {}
+    "C:\\Users\\thaua.silva\\Documents\\GitHub\\CatolicaSC\\SistemaBiblioteca\\Biblioteca.Console\\Biblioteca.Console.csproj": {}
   },
   "projects": {
-    "C:\\Users\\thaua.silva\\Desktop\\2B_POO_SOLUCOES\\SistemaBiblioteca\\Biblioteca.Console\\Biblioteca.Console.csproj": {
+    "C:\\Users\\thaua.silva\\Documents\\GitHub\\CatolicaSC\\SistemaBiblioteca\\Biblioteca.Console\\Biblioteca.Console.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\thaua.silva\\Desktop\\2B_POO_SOLUCOES\\SistemaBiblioteca\\Biblioteca.Console\\Biblioteca.Console.csproj",
+        "projectUniqueName": "C:\\Users\\thaua.silva\\Documents\\GitHub\\CatolicaSC\\SistemaBiblioteca\\Biblioteca.Console\\Biblioteca.Console.csproj",
         "projectName": "Biblioteca.Console",
-        "projectPath": "C:\\Users\\thaua.silva\\Desktop\\2B_POO_SOLUCOES\\SistemaBiblioteca\\Biblioteca.Console\\Biblioteca.Console.csproj",
+        "projectPath": "C:\\Users\\thaua.silva\\Documents\\GitHub\\CatolicaSC\\SistemaBiblioteca\\Biblioteca.Console\\Biblioteca.Console.csproj",
         "packagesPath": "C:\\Users\\thaua.silva\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\thaua.silva\\Desktop\\2B_POO_SOLUCOES\\SistemaBiblioteca\\Biblioteca.Console\\obj\\",
+        "outputPath": "C:\\Users\\thaua.silva\\Documents\\GitHub\\CatolicaSC\\SistemaBiblioteca\\Biblioteca.Console\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

@@ -1,0 +1,13 @@
+﻿List<Livro> livros = new List<Livr>();
+
+
+Console.Clear();
+Console.WriteLine("---=== Sistema de Biblioteca ===---");
+
+Livro livro1 = new Livro(1, "O Senhor dos Anéis", "J.R.R. Tolkien", 67, 1270); // O 1° livro é a classe e vamos criar um objeto dela que é o livro1, e o new é para inicializar
+
+Livro livro2 = new Livro(2, "Harry Potter e a Pedra Filosofal", "J.K. Rowling", 11, 223); // usando o construtor com parâmetros
+
+livro1.ImprimirLivro(); // chamando o método para imprimir os dados do livro1
+livro2.ImprimirLivro(); // chamando o método para imprimir os dados do livro2
+Console.ReadKey(); // para o console não fechar imediatamente
